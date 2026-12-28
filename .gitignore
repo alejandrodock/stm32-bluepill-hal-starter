@@ -1,0 +1,17 @@
+# STM32CubeIDE / CMake build artifacts
+Debug/
+Release/
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.su
+*.list
+
+# IDE metadata
+.metadata/
+.DS_Store
+Thumbs.db
